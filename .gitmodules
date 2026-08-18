@@ -1,0 +1,6 @@
+[submodule "unstray-user-service"]
+	branch = main
+[submodule "unstray-item-service"]
+	branch = main
+[submodule "unstray-media-service"]
+	branch = main
