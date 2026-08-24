@@ -1,6 +1,14 @@
 [submodule "unstray-user-service"]
+	path = unstray-user-service
+	url = https://github.com/kameshNethsara/unstray-user-service.git
 	branch = main
+
 [submodule "unstray-item-service"]
+	path = unstray-item-service
+	url = https://github.com/kameshNethsara/unstray-item-service.git
 	branch = main
+
 [submodule "unstray-media-service"]
+	path = unstray-media-service
+	url = https://github.com/kameshNethsara/unstray-media-service.git
 	branch = main
